@@ -1,4 +1,3 @@
-> **⚠ WARNING: This plugin has been discontinued.**  
 > Head over to [migration.md](migration.md) for migrate to the new flutter_stripe plugin
 
 
